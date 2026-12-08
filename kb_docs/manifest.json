@@ -1,0 +1,22 @@
+[
+  {
+    "doc_id": "doc_1",
+    "filename": "support_faq.md",
+    "allowed_roles": ["all"]
+  },
+  {
+    "doc_id": "doc_2",
+    "filename": "deploy_guide.md",
+    "allowed_roles": ["engineering", "admin"]
+  },
+  {
+    "doc_id": "doc_3",
+    "filename": "finance_secret.md",
+    "allowed_roles": ["finance", "admin"]
+  },
+  {
+    "doc_id": "doc_4",
+    "filename": "vip_sla.md",
+    "allowed_roles": ["support", "admin"]
+  }
+]

@@ -1,0 +1,13 @@
+services:
+  ticket-copilot:
+    build: .
+    container_name: ticket-copilot
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./kb_docs:/app/kb_docs:ro
+    env_file:
+      - path: .env
+        required: false
+    restart: unless-stopped
